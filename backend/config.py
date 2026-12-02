@@ -23,4 +23,4 @@ BOOK_PATHS = {
 
 CHUNK_SIZE = 1200  # characters per chunk
 TOP_K_CHUNKS = 5   # how many chunks we send to Groq per message
-MODEL_NAME = "llama-3.3-70b-versatile"  # example Groq model
+MODEL_NAME = "openai/gpt-oss-120b"  # example Groq model
