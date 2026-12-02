@@ -38,15 +38,15 @@ app.add_middleware(
 # ==============================
 # 🤖 Load FastText Model Safely
 # ==============================
-MODEL_PATH = os.path.join(os.path.dirname(__file__), "fasttext/lid.176.ftz")
+# MODEL_PATH = os.path.join(os.path.dirname(__file__), "fasttext/lid.176.ftz")
 
-if not os.path.exists(MODEL_PATH):
-    raise FileNotFoundError(f"FastText model not found at {MODEL_PATH}")
+# if not os.path.exists(MODEL_PATH):
+#     raise FileNotFoundError(f"FastText model not found at {MODEL_PATH}")
 
-ft_model = fasttext.load_model(MODEL_PATH)
+# ft_model = fasttext.load_model(MODEL_PATH)
 
-# Make model accessible in routes
-app.state.ft_model = ft_model
+# # Make model accessible in routes
+# app.state.ft_model = ft_model
 
 # ==============================
 # 📡 Register API Routes
